@@ -1,0 +1,15 @@
+body{
+    text-align: center;
+}
+
+.dark-mode{
+    background-color: black;
+}
+
+body.dark-mode div{
+    color: white;
+}
+
+body.dark-mode h2{
+    color: white;
+}
